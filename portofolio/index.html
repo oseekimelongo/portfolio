@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Expert Mines & Bureautique</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#f0f9ff",
+                100: "#e0f2fe",
+                200: "#bae6fd",
+                300: "#7dd3fc",
+                400: "#38bdf8",
+                500: "#0ea5e9",
+                600: "#0284c7",
+                700: "#0369a1",
+                800: "#075985",
+                900: "#0c4a6e",
+                950: "#082f49",
+              },
+            },
+            fontFamily: {
+              sora: ["Sora", "sans-serif"],
+              inter: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Sora:wght@400;600&display=swap");
+      .bg-grid-points {
+        background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+        background-size: 24px 24px;
+      }
+      .dark .bg-grid-points {
+        background-image: radial-gradient(#1f2937 1px, transparent 1px);
+      }
+      #viewport-wrapper {
+        transition: max-width 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+          border 0.3s ease, background-color 0.3s ease;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-white dark:bg-black  text-slate-900 dark:text-slate-100 transition-colors duration-500 font-inter antialiased min-h-screen"
+  >
+    <div
+      class="fixed inset-0 bg-grid-points opacity-[0.4] dark:opacity-[0.1] pointer-events-none"
+    ></div>
+
+    <nav
+      id="main-nav"
+      class="fixed top-0 w-full flex justify-between items-center px-6 py-4 z-50 backdrop-blur-md bg-black md:bg-white/70 border-b border-slate-800/50 md:border-slate-100 dark:md:bg-slate-900/70 dark:md:border-slate-800/50"
+    >
+      <div
+        class="flex items-center gap-2 bg-slate-800 md:bg-slate-100 dark:bg-slate-900 p-1.5 rounded-xl md:border-slate-200 dark:border-slate-800"
+      >
+        <button
+          id="btn-desktop"
+          class="p-2 rounded-md transition-all group viewport-button bg-primary-600 text-white"
+          onclick="changeView('desktop')"
+        >
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+            <path d="M8 21h8m-4-4v4"></path>
+          </svg>
+        </button>
+
+        <button
+          id="btn-mobile"
+          class="p-2 rounded-md transition-all group viewport-button text-slate-400 hover:text-primary-600"
+          onclick="changeView('mobile')"
+        >
+          <svg
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+          >
+            <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+            <path d="M12 18h.01"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div
+        class="font-sora font-bold text-xl tracking-tight text-white md:text-primary-950 dark:text-white uppercase italic"
+      >
+        My  PORTFOLIO
+      </div>
+
+      <button
+        id="theme-toggle"
+        class="flex items-center justify-center rounded-xl bg-slate-800 md:bg-primary-50 dark:bg-primary-900/30 border border-slate-700 md:border-primary-100 dark:border-primary-800 transition-all hover:scale-110"
+      >
+        <svg
+          id="moon-icon"
+          class="w-3 h-3 text-primary-400 md:text-primary-600 block dark:hidden"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <svg
+          id="sun-icon"
+          class="w-3 h-3 text-yellow-500 hidden dark:block"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <circle cx="12" cy="12" r="5"></circle>
+          <path
+            d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"
+          ></path>
+        </svg>
+      </button>
+    </nav>
+
+    <main
+      id="viewport-wrapper"
+      class="relative pt-32 pb-16 px-4 flex flex-col items-center max-w-2xl mx-auto min-h-screen transition-all duration-500"
+    >
+    <div class="relative inline-block mb-6 animate-float">
+      <div class="absolute -inset-2 bg-gradient-to-tr from-brand-primary to-brand-secondary rounded-full blur-md opacity-25 dark:opacity-40"></div>
+    
+      <img 
+        src="../image/IMG_8584.JPG" 
+        alt="Profile" 
+        class="relative w-32 h-32 rounded-full border-[6px] border-white dark:border-slate-900 shadow-xl object-cover"
+      />
+    </div>
+
+        <h1
+          class="font-sora text-3xl font-bold text-primary-950 dark:text-white mb-8"
+        >
+          Osee Kimelongo
+        </h1>
+        <p
+          class="text-slate-600 dark:text-slate-400 font-bold uppercase tracking-widest text-xs mb-6"
+        >
+        Full stack front
+        </p>
+        <div class="text-slate-600 dark:text-slate-400 text-[15px] leading-relaxed max-w-sm mb-6 space-y-4 mx-auto text-center">
+  
+          <p>
+            Ingénieur des mines et développeur web front-end, j'ai une expérience en production minière à la création d'applications web. 
+          </p>
+        
+          <p>
+            Je maîtrise bien le cycle de vie d'une mine Et les étapes de développement de sites internet.
+          </p>
+          
+        </div>
+      </div>
+
+      <div class="w-full space-y-4">
+
+
+        <a
+          href="#"
+          class="group flex items-center p-4 bg-white/80 dark:bg-primary-900/10 border border-slate-200 dark:border-primary-800/50 rounded-2xl hover:-translate-y-1 hover:shadow-lg transition-all backdrop-blur-sm"
+        >
+          <div
+            class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-100 dark:bg-primary-800 text-2xl mr-4"
+          >
+            ⛏️
+          </div>
+          <div class="flex-1">
+            <h3 class="font-bold text-primary-950 dark:text-primary-100">
+              Projets Miniers
+            </h3>
+            <p class="text-xs text-slate-500">Forage, Minage & Fragmentation</p>
+          </div>
+          <span
+            class="text-primary-400 group-hover:translate-x-1 transition-transform"
+            >→</span
+          >
+        </a>
+
+        <a
+        href="#"
+        class="group flex items-center w-full p-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-[24px] hover:border-sky-500 transition-all shadow-sm"
+      >
+        <div
+          class="w-12 h-12 flex items-center justify-center bg-slate-50 dark:bg-slate-800 rounded-2xl mr-4 group-hover:scale-110 transition-transform"
+        >
+          <span class="text-2xl">💻</span>
+        </div>
+        <div class="flex-1">
+          <h3 class="font-bold text-sm">Mon GitHub</h3>
+          <p class="text-xs text-slate-500">Découvrez mes codes sources</p>
+        </div>
+        <svg
+          class="w-5 h-5 text-slate-300 group-hover:text-sky-500 transition-colors"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          viewBox="0 0 24 24"
+        >
+          <path d="M9 5l7 7-7 7"></path>
+        </svg>
+      </a>
+
+
+        <a
+          href="#"
+          class="group flex items-center p-4 bg-white/80 dark:bg-primary-900/10 border border-slate-200 dark:border-primary-800/50 rounded-2xl hover:-translate-y-1 hover:shadow-lg transition-all backdrop-blur-sm"
+        >
+          <div
+            class="flex h-12 w-12 items-center justify-center rounded-xl bg-primary-100 dark:bg-primary-800 text-2xl mr-4"
+          >
+          🎥
+          </div>
+          <div class="flex-1">
+            <h3 class="font-bold text-primary-950 dark:text-primary-100">
+              YouTube Channel
+            </h3>
+            <p class="text-xs text-slate-500">Tutorials on Web Design & AI</p>
+          </div>
+          <span
+            class="text-primary-400 group-hover:translate-x-1 transition-transform"
+            >→</span
+          >
+        </a>
+
+
+        
+
+
+
+
+        <a
+          href="#"
+          class="group flex items-center p-4 bg-primary-950 dark:bg-primary-100 text-white dark:text-primary-950 rounded-2xl hover:scale-[1.02] shadow-xl transition-all"
+        >
+          <div class="flex-1 text-center font-bold italic">
+            TÉLÉCHARGER MON CV
+          </div>
+        </a>
+      </div>
+
+      <footer class="mt-auto pt-16 text-center">
+        <p class="text-[11px] uppercase tracking-[2px] text-slate-400 italic">
+          <a href="index.html">© 2026 Kisulo Kimelongo Osee Gabriel❤️ · Professionnel & Rigoureux</a>
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      // GESTION DU THÈME
+      const themeBtn = document.getElementById("theme-toggle");
+      if (
+        localStorage.theme === "dark" ||
+        (!("theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
+      ) {
+        document.documentElement.classList.add("dark");
+      }
+      themeBtn.addEventListener("click", () => {
+        document.documentElement.classList.toggle("dark");
+        localStorage.theme = document.documentElement.classList.contains("dark")
+          ? "dark"
+          : "light";
+      });
+
+      // SIMULATEUR DE VUE (LOGIQUE MOBILE CLAIRE / DESKTOP CLAIR)
+      function changeView(type) {
+        const wrapper = document.getElementById("viewport-wrapper");
+        const nav = document.getElementById("main-nav");
+        const btnDesktop = document.getElementById("btn-desktop");
+        const btnMobile = document.getElementById("btn-mobile");
+
+        if (type === "mobile") {
+          // --- MODE MOBILE ---
+          wrapper.style.maxWidth = "400px";
+          // On applique l'effet clair/flou seulement sur la partie mobile
+          wrapper.classList.add(
+            "bg-white/70",
+            "backdrop-blur-xl",
+            "border-y",
+            "border-slate-200",
+            "dark:bg-slate-900/70",
+            "dark:border-slate-800",
+            "shadow-[0_0_50px_-12px_rgba(0,0,0,0.5)]"
+          );
+
+          btnMobile.classList.add("bg-primary-600", "text-white");
+          btnMobile.classList.remove("text-slate-400");
+          btnDesktop.classList.remove("bg-primary-600", "text-white");
+          btnDesktop.classList.add("text-slate-400");
+        } else {
+          // --- MODE DESKTOP ---
+          wrapper.style.maxWidth = "42rem";
+          // On retire l'effet spécifique au simulateur mobile pour laisser le style desktop
+          wrapper.classList.remove(
+            "bg-white/70",
+            "backdrop-blur-xl",
+            "border-y",
+            "border-slate-200",
+            "dark:bg-slate-900/70",
+            "dark:border-slate-800",
+            "shadow-[0_0_50px_-12px_rgba(0,0,0,0.5)]"
+          );
+
+          btnDesktop.classList.add("bg-primary-600", "text-white");
+          btnDesktop.classList.remove("text-slate-400");
+          btnMobile.classList.remove("bg-primary-600", "text-white");
+          btnMobile.classList.add("text-slate-400");
+        }
+      }
+    </script>
+  </body>
+</html>
